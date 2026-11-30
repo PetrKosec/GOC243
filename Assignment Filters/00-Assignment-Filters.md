@@ -18,6 +18,10 @@
 - operatingSystemSKU (Operating System SKU)
   - EnterpriseEval (Windows 10/11 Enterprise Evaluation (72))
   - Professional (Windows 10/11 Professional (48))
+```
+Get-WmiObject -Class Win32_OperatingSystem |select operatingsystemSKU
+```
+
 - cpuArchitecture (CPU Architecture)
   - amd64 (x64)
   - arm64
