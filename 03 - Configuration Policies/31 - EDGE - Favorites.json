@@ -26,13 +26,13 @@
   {
     "children": [
       {
+        "name": "01 - Search - Configure Search On Taskbar Mode",
+        "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-search#configuresearchontaskbarmode"
+      },
+      {
         "name": "03 - Control Policy Conflict",
         "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-controlpolicyconflict"
       },
-      {
-        "name": "01 - Search - Configure Search On Taskbar Mode",
-        "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-search#configuresearchontaskbarmode"
-      }
     ],
     "name": "03 - Configuration Policies"
   }
