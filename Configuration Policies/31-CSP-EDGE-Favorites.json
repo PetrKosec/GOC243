@@ -1,0 +1,26 @@
+[
+  {
+    "toplevel_name": "GOC243"
+  },
+  {
+    "name": "KOSEC GitHub",
+    "url": "github.com/petrkosec"
+  },
+  {
+    "name": "ePrezence",
+    "url": "eprezence.gopas.cz"
+  },
+  {
+    "children": [
+      {
+        "name": "Microsoft Intune Blog",
+        "url": "techcommunity.microsoft.com/category/microsoftintune/blog/microsoftintuneblog"
+      },
+      {
+        "name": "Microsoft Edge",
+        "url": "www.microsoft.com/windows/microsoft-edge"
+      }
+    ],
+    "name": "Microsoft Edge links"
+  }
+]
