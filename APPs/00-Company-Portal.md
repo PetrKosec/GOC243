@@ -1,1 +1,17 @@
 Company Portal (UWP - per All Users)
+
+Varianta 1: Download MSIX Apps
+https://apps.microsoft.com
+
+https://store.rg-adguard.net
+https://msft-store.tplant.com.au/
+
+https://github.com/maxbakhub/winposh/blob/main/WindowsDesktopManagement/Download-AppxPackage.ps1
+Download-AppxPackage "https://apps.microsoft.com/detail/9NKSQGP7F2NH" "$ENV:USERPROFILE\Desktop"
+Add-AppxPackage -Path .\MicrosoftWhiteboard.msixbundle
+
+Varianta 3: Winget
+winget search Whiteboard
+winget install Microsoft.Whiteboard
+winget download Microsoft.Whiteboard
+https://github.com/atom/atom/releases/download/v1.60.0/AtomSetup-x64.exe
