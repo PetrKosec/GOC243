@@ -7,7 +7,7 @@ $compliancePolicyJson = @"
   "passwordBlockSimple": true,
   "passwordMinimumLength": 8,
   "passwordRequiredType": "alphanumeric",
-  "osMinimumVersion": "10.0.19041",
+  "osMinimumVersion": "10.0.26100",
   "bitLockerEnabled": true,
   "secureBootEnabled": true,
   "codeIntegrityEnabled": true,
