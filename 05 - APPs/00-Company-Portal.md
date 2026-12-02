@@ -1,4 +1,7 @@
-Company Portal (UWP - per All Users)
+#### Microsoft Store app (new)
+- Company Portal (UWP - per All Users)
+- PowerShell
+- Visual Studio Code
 
 Varianta 1: Download MSIX Apps
 ```
