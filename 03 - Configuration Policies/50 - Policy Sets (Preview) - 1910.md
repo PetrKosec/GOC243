@@ -9,9 +9,24 @@ You can use policy sets to:
 - Assign commonly used or relevant apps to all users
 
 What can be included in a policy set?
+
 - Apps
+  - iOS/iPadOS store app
+  - iOS/iPadOS line-of-business app
+  - Managed iOS/iPadOS line-of-business app
+  - Android store app
+  - Android line-of-business app
+  - Managed Android line-of-business app
+  - Microsoft 365 Apps
+  - Microsoft 365 Apps (macOS)
+  - Microsoft Edge
+  - Microsoft Edge (macOS)
+  - Microsoft Defender ATP (macOS)
   - Windows MSI line-of-business app
-  - iOS store 
+  - Web link
+  - Built-In iOS/iPadOS app
+  - Built-In Android app
+
 - App configuration policies
 - App protection policies
 - Device configuration profiles
