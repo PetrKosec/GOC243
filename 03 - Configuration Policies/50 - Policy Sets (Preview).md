@@ -10,6 +10,8 @@ You can use policy sets to:
 
 What can be included in a policy set?
 - Apps
+  - Windows MSI line-of-business app
+  - iOS store 
 - App configuration policies
 - App protection policies
 - Device configuration profiles
