@@ -1,9 +1,11 @@
 ### Content
 - Introduction
 - Groups and Accounts
-- Policies
+- Enrollment
+- Configuration Policies
+- Compliance Policies
+- Scripts and Remediations
 - Applications
-- Scripts
 - Troubleshooting
 
 ### Přestávky
