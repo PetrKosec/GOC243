@@ -23,6 +23,8 @@
 ```
 (device.deviceOwnership -eq "Corporate")
 
+(device.trustType -eq "Azure AD Joined") and (device.deviceOwnership -eq "Corporate")
+
 (device.deviceCategory -eq "IT")
 
 (device.deviceCategory -eq "Finance")
