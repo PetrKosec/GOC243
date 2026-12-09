@@ -1,3 +1,5 @@
+https://learn.microsoft.com/cs-cz/intune/fundamentals/filters/overview
+
 #### Property
 - deviceName (Device name)
 - manufacturer (Manufacturer)
