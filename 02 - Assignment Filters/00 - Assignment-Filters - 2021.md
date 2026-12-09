@@ -1,6 +1,6 @@
 https://learn.microsoft.com/cs-cz/intune/fundamentals/filters/overview
 
-#### Property
+#### Property (11 items)
 - deviceName (Device name)
 - manufacturer (Manufacturer)
 - model (Model)
