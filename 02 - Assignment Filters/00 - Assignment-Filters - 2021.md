@@ -1,22 +1,31 @@
 https://learn.microsoft.com/cs-cz/intune/fundamentals/filters/overview
 
 #### Property (11 items)
-- deviceName (Device name)
+- deviceName (Device name) = 1...3072 characters
+  
 - manufacturer (Manufacturer)
+  
 - model (Model)
+  
 - deviceCategory (Device category)
+  - (device.deviceCategory -eq "Warehouse")
+
 - osVersion (OS version)
+
 - operatingSystemVersion (Operating System version)
+  
 - deviceOwnership (Ownership)
   - Personal
   - Corporate
-  - Unknown  
+  - Unknown
+    
 - enrollmentProfileName (Enrollment profile name)
 - deviceTrustType (Microsoft Entra Join Type)
-  - Azure AD joined
-  - Azure AD registered
-  - Hybrid Azure AD joined
-  - Unknown
+  - Azure AD joined - (device.deviceTrustType -eq "Azure AD joined")
+  - Azure AD registered (device.deviceTrustType -eq "Azure AD registered")
+  - Hybrid Azure AD joined (device.deviceTrustType -eq "Hybrid Azure AD joined")
+  - Unknown - (device.deviceTrustType -eq "Unknown")
+    
 - operatingSystemSKU (Operating System SKU)
   - EnterpriseEval (Windows 10/11 Enterprise Evaluation (72))
   - Professional (Windows 10/11 Professional (48))
