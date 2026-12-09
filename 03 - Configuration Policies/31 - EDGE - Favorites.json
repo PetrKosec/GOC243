@@ -30,10 +30,23 @@
         "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-search#configuresearchontaskbarmode"
       },
       {
-        "name": "03 - Control Policy Conflict",
+        "name": "02 - Control Policy Conflict",
         "url": "https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-controlpolicyconflict"
       },
     ],
     "name": "03 - Configuration Policies"
+  },
+  {
+    "children": [
+      {
+        "name": "01 - Microsoft Intune Blog",
+        "url": "techcommunity.microsoft.com/category/microsoftintune/blog/microsoftintuneblog"
+      },
+      {
+        "name": "02 - Graph Explorer",
+        "url": "https://developer.microsoft.com/en-us/graph/graph-explorer"
+      }
+    ],
+    "name": "05 - Applications"
   }
 ]
