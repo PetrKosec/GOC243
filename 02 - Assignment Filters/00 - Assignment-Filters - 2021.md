@@ -2,9 +2,12 @@ https://learn.microsoft.com/cs-cz/intune/fundamentals/filters/overview
 
 #### Property (11 items)
 - deviceName (Device name) = 1...3072 characters
+  - StartsWith CLOUD
   
 - manufacturer (Manufacturer)
-  
+  - (device.manufacturer -contains "Microsoft") -and (device.deviceCategory -notContains "Kiosk")
+  - Equals Microsoft Corporation (device.manufacturer -eq „Microsoft Corporation“)
+
 - model (Model)
   
 - deviceCategory (Device category)
