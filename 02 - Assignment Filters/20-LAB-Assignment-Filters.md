@@ -18,3 +18,17 @@
 - All Corporate Devices
 - EntraID joined devices
 - 
+
+### Practice: Common rules
+
+(device.deviceOwnership -eq "Corporate")
+
+(device.deviceCategory -eq "IT")
+
+(device.deviceCategory -eq "Finance")
+
+(device.enrollmentProfileName -eq "Autopilot-Standard")
+
+(device.manufacturer -eq "Dell Inc.")
+
+(device.model -contains "Latitude")
