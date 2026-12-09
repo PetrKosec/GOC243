@@ -21,7 +21,7 @@ Policy Sets (preview)
 - Microsoft Edge
 - Windows MSI line-of-business app
 
-Deployments (preview) = Rings
+Deployments (preview) = Rings + Deployment plans (Reusable Templates)
 - Configuration policies
 - Endpoint security
 
