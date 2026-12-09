@@ -22,6 +22,8 @@ Policy Sets (preview)
 - Windows MSI line-of-business app
 
 Deployments (preview) = Rings + Deployment plans (Reusable Templates)
+- Supports only one payload
+- Applications: Win32 Apps, Enterprise Apps + Supersedence and Required (No Automatic)
 - Configuration policies
 - Endpoint security
 
