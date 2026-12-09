@@ -17,10 +17,10 @@
 ```
 - All Corporate Devices
 - EntraID joined devices
-- 
 
 ### Practice: Common rules
 
+```
 (device.deviceOwnership -eq "Corporate")
 
 (device.deviceCategory -eq "IT")
@@ -32,3 +32,4 @@
 (device.manufacturer -eq "Dell Inc.")
 
 (device.model -contains "Latitude")
+```
