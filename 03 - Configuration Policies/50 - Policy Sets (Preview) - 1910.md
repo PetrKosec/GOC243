@@ -1,3 +1,5 @@
+https://learn.microsoft.com/en-us/intune/fundamentals/policy-sets
+
 What can I use policy sets for?
 - A policy set is an assignable collection of apps, policies, and other management objects you've created.
 - Creating a policy set enables you to select many different objects at once, and assign them from a single place.
