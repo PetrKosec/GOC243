@@ -17,11 +17,11 @@
         "url": "techcommunity.microsoft.com/category/microsoftintune/blog/microsoftintuneblog"
       },
       {
-        "name": "Microsoft Edge",
-        "url": "www.microsoft.com/windows/microsoft-edge"
+        "name": "Graph Explorer",
+        "url": "https://developer.microsoft.com/en-us/graph/graph-explorer"
       }
     ],
-    "name": "Microsoft Edge links"
+    "name": "Microsoft 365 links"
   },
   {
     "children": [
