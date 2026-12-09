@@ -43,8 +43,8 @@
         "url": "techcommunity.microsoft.com/category/microsoftintune/blog/microsoftintuneblog"
       },
       {
-        "name": "02 - Graph Explorer",
-        "url": "https://developer.microsoft.com/en-us/graph/graph-explorer"
+        "name": "02 - M365 Office configuration",
+        "url": "https://config.office.com/officeSettings"
       }
     ],
     "name": "05 - Applications"
