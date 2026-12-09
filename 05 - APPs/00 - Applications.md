@@ -22,3 +22,7 @@ Policy Sets (preview)
 - Windows MSI line-of-business app
 
 Deployments (preview)
+
+Supersedence
+- 10 + 1 Apps
+- Example: PowerShell
