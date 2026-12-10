@@ -45,6 +45,10 @@
       {
         "name": "02 - M365 Office configuration",
         "url": "https://config.office.com/officeSettings"
+      },
+      {
+        "name": "03 - GitHub: Microsoft Win32 Content Prep Tool",
+        "url": "https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool"
       }
     ],
     "name": "05 - Applications"
