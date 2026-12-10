@@ -1,4 +1,4 @@
-- Mozilla Firefox
+- Mozilla Firefox: https://github.com/mozilla/policy-templates/releases
   - Mozila
   - Firefox
 
