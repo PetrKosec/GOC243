@@ -12,3 +12,6 @@ https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-accou
 
 ### Control Policy Conflict CSP  
 https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-controlpolicyconflict
+
+### ADMX_ControlPanel
+https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-controlpanel
