@@ -27,3 +27,5 @@ Chrome:
 ```
 <using namespace="Microsoft.Policies.Windows" prefix="windows"/>
 ```
+Graph PowerShell
+Get-MgDeviceManagementGroupPolicyUploadedDefinitionFile
