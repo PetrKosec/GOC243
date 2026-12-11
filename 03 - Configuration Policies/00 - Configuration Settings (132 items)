@@ -1,0 +1,153 @@
+	• Above Lock
+		○ Allow Cortana Above Lock
+		○ Allow Toasts
+
+	• Account Management
+		○ Deletion Policy
+		○ Enable Profile Manager
+		○ Profile Inactivity Treshold
+		○ Storage Capacity Start Deletion
+		○ Storage Capacity Stop Deletion
+
+	• Accounts
+		○ Allow Adding Non Microsoft Accounts Manually
+		○ Allow Microsoft Account Connection
+		○ Allow Microsoft Account Sign In Assistant
+		○ Domain Names for Email Sync
+
+	• Administrative Templates
+	• App Control for Business
+	• Application Defaults
+	• Auditing
+	• Authentication
+	• BitLocker
+	• BITS
+	• Bluetooth
+	• Browser
+	• Camera
+	• Cellular
+	• Cloud Desktop
+	• Config Refresh
+	• Connectivity
+	• Control Policy Conflict
+	• Converters
+	• Credential Providers
+	• Cryptography
+	• Data Protection
+	• Defender
+	• Delivery Optimization
+	• Device Guard
+	• Device Health Monitoring
+	• Device Lock
+	• Display
+	• Dma Guard
+	• Eap
+	• Education
+	• Email
+	• Enterprise Cloud Print
+	• eSIM
+	• Experience
+	• Exploit Guard
+	• Federated Authentication
+	• File Explorer
+	• Firewall
+	• FSLogix
+	• Games
+	• Google
+	• Handwriting
+	• Human Presence
+	• Kerberos
+	• Kiosk Browser
+	• Lanman Server
+	• Lanman Workstation
+	• Licensing
+	• List Sync
+	• Local Policies Security Options
+	• Local Security Authority
+	• Lock Down
+	• Maps
+	• Memory Dump
+	• Messaging
+	• Microsoft Access 2016
+	• Microsoft App Store
+	• Microsoft Defender for Endpoint
+	• Microsoft Edge
+	• Microsoft Edge - Default Settings (user can override)
+	• Microsoft Edge Update
+	• Microsoft Edge Web View2
+	• Microsoft Excel 2016
+	• Microsoft Lync Feature Policies
+	• Microsoft Office 2016
+	• Microsoft Office 2016 (Machine)
+	• Microsoft Outlook 2016
+	• Microsoft PowerPoint 2016
+	• Microsoft Project 2016
+	• Microsoft Publisher 2016
+	• Microsoft Teams
+	• Microsoft Visio 2016
+	• Microsoft Visual Studio
+	• Microsoft Word 2016
+	• Mixed Reality
+	• Multi SIM
+	• Network Isolation
+	• Network List Manager
+	• News and interests
+	• Notifications
+	• OneDrive
+	• OneNote Options
+	• Personal Data Encryption
+	• Personalization
+	• PKCS certificate
+	• PKCS imported certificate
+	• Power
+	• Printer Provisioning
+	• Printers
+	• Privacy
+	• Reboot
+	• Remote Desktop
+	• Remote Remediation
+	• SCEP certificate
+	• Search
+	• Secure Boot
+	• Security
+	• Settings
+	• Shared PC
+	• Smart Screen
+	• Speech
+	• Start
+	• Storage
+	• Sudo
+	• System
+	• System Services
+		○ Configure Home Group Listener Service Startup Mode (2 / 3 / 4)
+		○ Configure Home Group Provider Service Startup Mode
+		○ Configure Xbox Accessory Management Service Startup Mode (Automatic / Manual / Disabled)
+		○ Configure Xbox Live Auth Manager Service Startup Mode
+		○ Configure Xbox Live Game Save Service Startup Mode
+		○ Configure Xbox Live Networking Service Startup Mode
+		
+	• Task Manager
+	• Task Scheduler
+	• Tenant Lockdown
+	• Text Input
+	• Time Language Settings
+	• Troubleshooting
+	• Trusted Certificate
+	• User Rights
+	• Virtualization  Based Technology
+	• VPN Connection
+	• Wi-Fi Connection
+	• Wi-Fi Settings
+	• Widgets
+	• Windows AI
+	• Windows Backup And Restore
+	• Windows Defender Security Center
+	• Windows Hello For Business
+	• Windows Ink Workplace
+	• Windows Licensing
+	• Windows Logon
+	• Windows Sandbox
+	• Windows Subsystem For Linux
+	• Windows Update For Business
+	• Wireless Display
+	• Wireless Network Preference
