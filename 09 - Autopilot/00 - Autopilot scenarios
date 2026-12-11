@@ -1,0 +1,7 @@
+Scenarios:
+
+	- Windows Autopilot user-driven mode
+	- Windows Autopilot self-deploying mode
+	- Autopilot for existing devices
+	- Windows Autopilot for pre-provisioned deployment
+Windows Autopilot reset
