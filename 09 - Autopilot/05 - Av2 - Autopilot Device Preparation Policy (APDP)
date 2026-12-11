@@ -1,3 +1,15 @@
+Wizard nepovoluje v poli Name např. - 
+
+Convert all targeted devices to Autopilot (No / Yes)
+
+Deployment Mode: User-Driven / Self-Deploying
+Join to Microsoft Entra ID as: Microsoft Entra joined / Microsoft Entra Hybrid joined
+
+User account type: Administrator / Standard
+Allow pre-provisioned deployment: No / Yes (5x Windows key)
+
+Apply device name template: No / Yes
+
 Složitější:
 	- Device group
 	- User group
