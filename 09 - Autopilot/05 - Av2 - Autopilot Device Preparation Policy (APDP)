@@ -1,0 +1,32 @@
+Složitější:
+	- Device group
+	- User group
+	- Enrollment Status Page
+	- Apps
+	- Scripts
+	- Security Policy
+	- Role Scope Tags
+
+Connect-MgGraph -Scopes `
+    DeviceManagementConfiguration.ReadWrite.All, `
+    DeviceManagementServiceConfig.ReadWrite.All
+
+# Vytvoření APDP profilu 
+
+$DisplayName = "APDP - Corporate Devices"
+$Description = "Windows Autopilot Device Preparation"
+
+$Body = @{
+    "@odata.type" = "#microsoft.graph.devicePreparationDeployment"
+    displayName = $DisplayName
+    description = $Description
+    devicePreparationType = "windowsAutopilotDevicePreparation"
+} | ConvertTo-Json -Depth 10
+
+$Deployment = Invoke-MgGraphRequest `
+    -Method POST `
+    -Uri "https://graph.microsoft.com/beta/deviceManagement/devicePreparations" `
+    -Body $Body `
+    -ContentType "application/json"
+
+$Deployment
