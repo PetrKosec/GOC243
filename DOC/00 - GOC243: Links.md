@@ -27,3 +27,6 @@ https://github.com/byteben/Win32App-Migration-Tool
 
 https://github.com/MicrosoftLearning/MD-102T00-Microsoft-365-Endpoint-Administrator/tree/main
 
+#### EntraID
+
+https://sub2tenant.com/
