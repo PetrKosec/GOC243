@@ -1,0 +1,139 @@
+Platform - Profile Type: Templates
+
+Properties Catalog (141 properties)
+
+
+• Platform: 
+	• Windows 10 and later (22 templates)
+	
+	• Windows 8.1 and later (5 templates)
+		○ Device restrictions
+		○ SCEP certificate
+		○ Trusted certificate
+		○ VPN
+		○ Wi-Fi
+			§ XML Profile
+• BIOS configurations and other settings (DELL) - Configuration file
+
+• Custom
+
+• Delivery Optimization (DO Download Mode - HTTP only…)
+	• LAN - zařízení sdílí obsah v rámci lokální sítě 
+	• GROUP - sdílí v rámci skupiny 
+	• SIMPLE - stahování pouze z Internetu 
+	• BYPASS - DO je vypnuto 
+
+• Device Firmware Configuration Interface (DFCI)
+	• UEFI access
+	• Security Settings
+	• Cameras
+	• Microphones and speakers
+	• Radios
+	• Boot options
+	• Ports
+	• Wake settings
+
+• Domain Join (CN prefix, domain name, OU) 
+• Edition upgrade and mode switch 
+• Email 
+
+• Endpoint protection (11 settings)
+	• Microsoft Defender Application Guard
+	• Windows Firewall
+	• Microsoft Defender SmartScreen
+		○ SmartScreen for Apps and Files (Not configured)
+		○ Unverified files execution (Not configured)
+	• Windows Encryption
+	• Microsoft Defender Exploit Guard
+	• Microsoft Defender Application Guard
+	• Microsoft Defender Credential Guard
+	• Microsoft Defender Security Center
+	• Local device security options
+	• Xbox services
+	• User Rights
+
+
+• Device restrictions 
+
+• SCEP certificate 
+• Trusted certificate 
+• VPN
+	• Check Point Capsule VPN
+	• Cisco AnyConnect
+	• Citrix
+	• F5 Access
+	• Palo Alto Networks GlobalProtect
+	• Pulse Secure
+	• SonicWall Mobile Connect
+	• Automatic (Native type)
+	• IKEv2 (Native type)
+	• L2TP (Native type)
+	• PPTP (Native type)
+
+• Wi-Fi 
+  
+• Administrative templates (retired) 
+• 
+• 
+
+• KIOSK
+	• Not Configured
+	• Single app, full-screen kiosk
+		○ User logon type: Auto logon / Local user account / Microsoft Entra user or group
+		○ Application type: Microsoft Edge browser / Microsoft Edge Legacy browser / KIOSK browser / Store app
+		○ Maintenace Windows
+	• Multi app kiosk
+
+
+• Device Restrictions (24 settings)
+	• App Store
+	• Cellular and connectivity
+	• Cloud and Storage
+	• Cloud Printer
+	• Control Panel and Settings
+	• Display
+	• General
+	• Locked Screen Experience
+	• Messaging
+	• Microsoft Edge Legacy
+	• Network Proxy
+	• Password
+	• Per-app privacy exceptions
+	• Personalization
+	• Printer
+	• Privacy
+	• Projection
+	• Reporting and Telemetry
+	• Search
+	• Start
+	• Microsoft Defender SmartScreen
+		○ SmartScreen for Microsoft Edge Legacy (Require / Not configured)
+		○ Malicious site access (Block / Not configured)
+		○ Unverified file download (Block / Not configured)
+	• Windows Spotlight
+	• Microsoft Defender Antivirus
+	• Power Settings
+
+• Device Restrictions (Windows 10 Team) 
+
+• Microsoft Defender Application Guard 
+• Windows Firewall 
+• Microsoft Defender SmartScreen 
+• Windows Encryption 
+• Microsoft Defender Exploit Guard 
+• Microsoft Defender Application Control 
+• Microsoft Defender Credential Guard 
+• Microsoft Defender Security Center 
+• Local device security options 
+• Xbox services 
+• User Rights 
+• Identity protection (Deprecated) - Windows Hello for Business 
+• Imported Administrative templates (Preview) 
+• Kiosk (Single app, full-screen kiosk or Multi app kiosk) 
+• Microsoft Defender for Endpoint 
+• Network boundary 
+• PKCS certificate 
+• PKCS imported certificate 
+• Properties catalog 
+• Windows health monitoring
+	• Endpoint analytics
