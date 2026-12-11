@@ -13,6 +13,8 @@ https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool
 
 #### GitHub Tips
 
+https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool/tree/master
+
 https://github.com/petripaavola/IntuneDeviceDetailsGUI
 
 https://intuneqlinks.net/wall-of-tools
