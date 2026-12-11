@@ -1,0 +1,89 @@
+	• Standard Security Baseline for HoloLens 2 (Version 1)
+	• Advanced Security Baseline for HoloLens 2 (Version 1)
+	
+	• Local AI Agent Baseline - OpenClaw (Version 1) - 2 settings
+		○ Windows Subsystem for Linux
+			§ Allow WSL1 - Enabled
+			§ Allow the Windows Subsystem for Linux - Enabled
+		○ Firewall
+			§ Block nodejs in LOCALAPPDATA folder - Block
+			§ Block nodejs in ProgramFiles folder - Block
+	
+	• Microsoft 365 Apps for Enterprise Security Baseline (Version 2515) - 12 settings
+		○ Administrative Templates
+		○ Microsoft Access 2016
+		○ Microsoft Excel 2016
+		○ Microsoft Lync Feature Policies
+		○ Microsoft Office 2016
+		○ Microsoft Office 2016 (Machine)
+		○ Microsoft Outlook 2016
+		○ Microsoft PowerPoint 2016
+		○ Microsoft Project 2016
+		○ Microsoft Publisher 2016
+		○ Microsoft Visio 2016
+		○ Microsoft Word 2016
+	
+	• Microsoft Defender for Endpoint Security Baseline (Version 24H1) - 7 settings
+		○ Administrative Templates (7 settings)
+		○ BitLocker (3 settings)
+			§ Allow Warning For Other Disk Encryption - Enabled
+			§ Configure Recovery Password Rotation - Refresh on for both Entra ID-joined and hybrid-joined devices
+			§ Require Device Encryption - Enabled
+		○ Defender (27 settings)
+		○ Device Guard (1 settings)
+			§ Credential Guard - (Enabled with UEFI lock) Turns on Credential Guard with UEFI lock.
+		○ DMA Guard (1 settings)
+			§ Device Enumeration Policy - Block all (Most restrictive)
+		○ Firewall
+		○ Microsoft Edge
+			§ Configure Microsoft Defender SmartScreen - Enabled
+			§ Configure Microsoft Defender SmartScreen to block potentially unwanted apps --- Enabled
+			§ Enable Microsoft Defender SmartScreen DNS requests - Enabled
+			§ Enable new SmartScreen library (obsolete) - Enabled
+			§ Force Microsoft Defender SmartScreen checks on downloads from trusted sources - Enabled
+			§ Prevent bypassing Microsoft Defender SmartScreen prompts for sites - Enabled
+			§ Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads - Enabled
+			
+		
+	• Security Baseline for Microsoft Edge (Version 139)
+	
+	• Security Baseline for Windows 10 and later (Version 26H2) - 30 settings
+		○ Administrative Templates
+		○ Auditing
+		○ Browser
+		○ Data Protection
+			§ Allow Direct Memory Access - Block
+		○ Defender
+		○ Device Guard
+		○ Device Lock
+		○ DMA Guard
+		○ Experience
+		○ Firewall
+		○ Kerberos
+		○ Lanman Server
+		○ Lanman Workstation
+		○ Local Policies Security Options
+		○ Local Security Authority
+		○ Microsoft App Store
+		○ Microsoft Edge
+		○ Privacy
+		○ Search
+			§ Allow Indexing Encrypted Stores Or Items - Block
+		○ Smart Screen
+		○ Sudo
+		○ System Services
+		○ Task Scheduler
+			§ Enable Xbox Game Save Task - Disabled
+	• User Rights
+	• Virtualization Based Technology
+	• Wi-Fi Settings
+	• Windows Hello For Business
+	• Windows Ink Workspace
+	• LAPS
+		○ Backup Directory - Backup the password to Microsoft Entra ID only
+	• Printers (new)
+		○ Configure Windows Ready Print Driver Ranking - Enabled
+		
+	
+	• Windows 365 for Agents Security Baseline (Version 24H1) - 19 policies
+	• Windows 365 Security Baseline (Version 24H1)
