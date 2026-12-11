@@ -4,4 +4,43 @@ Scenarios:
 	- Windows Autopilot self-deploying mode
 	- Autopilot for existing devices
 	- Windows Autopilot for pre-provisioned deployment
-Windows Autopilot reset
+	- Windows Autopilot reset
+
+1. Company Portal
+2. Defender for Endpoint
+3. VPN Client
+4. Microsoft 365 Apps
+5. OneDrive
+6. Teams
+7. Remote Help
+8. Edge for Business
+---------------------------------
+9. SAP GUI / Citrix Workspace
+---------------------------------
+10. Ostatní aplikace po přihlášení
+
+
+
+Microsoft 365 Apps
+├── Teams
+├── OneDrive
+├── Outlook
+└── Office Add-ins
+
+VPN Client
+├── Device Certificate
+└── VPN Profile
+
+Defender for Endpoint
+├── Security Baseline
+└── Compliance Policy
+
+Company Portal
+└── Intune Enrollment
+
+Citrix Workspace
+└── VPN / Internet Access
+
+SAP GUI
+└── VPN / Internal Network
+
