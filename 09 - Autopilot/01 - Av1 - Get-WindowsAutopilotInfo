@@ -1,0 +1,62 @@
+Script:
+
+Install-script Get-WindowsAutopilotInfo -Scope AllUsers -Force
+C:\Program Files\WindowsPowershell\Scripts
+
+Set-executionpolicy bypass
+(Get-WindowsAutopilotInfo.ps1).'hardware hash'
+(Import-csv C:\TEMP\*.csv).'hardware hash'
+ 
+PowerShell (OEM Activation Tool z ADK)
+& 'E:\WindowsADK-Win11-22H2\Assessment and Deployment Kit\Deployment Tools\amd64\Licensing\oa30\oa3Tool.exe'  /DecodeHWHash=$((import-csv C:\TEMP\DeviceHash…csv).'hardware hash')
+
+Get-WindowsAutopilotInfo.ps1 -Online -AssignedComputerName
+
+& 'E:\WindowsADK\Assessment and Deployment Kit\Deployment Tools\amd64\Licensing\OA30\oa3tool.exe' /DecodeHwHash
+
+$hwhash = Get-WindowsAutopilotInfo.ps1
+/DecodeHwHash=$($hwhash.'Hardware Hash')
+
+gwmi Win32_BIOS | select SerialNumber
+gwmi Win32_ComputerSystemProduct | select IdentifyingNumber
+gwmi Win32_ComputerSystemProduct | select UUID
+
+/ValidateHwHash 
+
+gwmi Win32_BIOS | select SerialNumber
+gwmi Win32_ComputerSystemProduct | select IdentifyingNumber
+gwmi Win32_ComputerSystemProduct | select UUID
+
+
+Get-WindowsAutopilotInfo.ps1
+-Online
+-TenantId
+-AssignedComputerName	# only with -Online paramset
+-GroupTag
+-AssignedUser
+
+-AddToGroup # adds the created AAD/EntraID device object into Azure AD (Entra ID) group
+
+Graph-User-Group-Device-Intune.bat
+
+Update-MgDeviceManagementWindowsAutopilotDeviceIdentityDeviceProperty
+-WindowsAutopilotDeviceIdentityId
+-GroupTag
+-UserPrincipalName	
+-AddressableUserName	# user display name
+-DisplayName		# machine name
+
+-PurchaseOrderId                                     # not supported yet
+-Body @{ purchaseOrderIdentifier = 'order 3904095' ] # not supported yet
+
+
+Get-MgDevice -DeviceId
+# -DeviceId ....... AAD/EntraID object ID (chaos :-))
+# Id .............. AAD/EntraID object ID
+# DeviceId ........ AAD/EntraID device ID
+# [ZTDID] ......... ZTDID in Autopilot service
+# [OrderId] ....... GroupTag (chaos :-))
+
+
+
+
