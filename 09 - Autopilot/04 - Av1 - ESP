@@ -1,0 +1,60 @@
+Maximum: 50+1 ESP in a Tenant
+Timeout = 15 minutes
+
+EnrollmentStatusTracking CSP
+FirstSyncStatus CSP
+
+https://learn.microsoft.com/en-us/intune/device-enrollment/windows/setup-status-page
+
+Max: 100 Apps
+	- Per machine line-of-business (LOB) msi apps
+	- LOB store apps where installation context = device
+	- Win32 applications for currently supported version of Windows
+	- WinGet applications
+	- Don't mix LOB and Win32 Apps = TrustedInstaller = MSI Install + IME = spustí souběžně…
+
+Tipy:
+- Company Portal
+- PowerShell Core
+- Microsoft 365 Apps
+- EDGE
+- VPN klient (Cisco AnyConnect, GlobalProtect, FortiClient, Zscaler)
+- EDR / Antivirus (Defender for Endpoint, CrowdStrike, SentinelOne)
+- SSO klienti (Okta, Workspace ONE Intelligence Hub)
+- LAPS / certifikační komponenty
+
+- OneDrive (pokud používám Know Folder Move)
+- Teams
+- Adobe Reader
+- Firemní tiskové nebo síťové utility
+- Remote support tools (Quick Assist, TeamViewer Host, BeyondTrust)
+
+Tier 1
+Tier 2
+
+Microsoft First (APDP+ESP) Required
+	- M365 Apps
+	- Teams
+	- OneDrive
+	- Company Portal
+	- Defender for Endpoint
+
+Device Context po přihlášení
+
+Device Context po přihlášení
+	• CMG / ConfigMgr agent (pokud je potřeba Co-management)
+	• Firemní certifikáty
+	• Wi-Fi profily
+	• BitLocker politiky
+	• LAPS
+	User Context po přihlášení
+		○ Visio
+		○ Project
+		○ PowerShell 7
+		○ Windows Terminal
+		○ VS Code
+		○ Interní nástroje
+
+
+Due to OS restrictions, a limited selection of filters are available for ESP assignments.
+The picker only shows filters that have rules defined for model, manufacturer, osVersion, operatingSystemSKU, deviceOwnership, and enrollmentProfileName properties. model and manufacturer are available with Windows 11, version 23H2 with KB5035942 or later, or version 22H2 with KB5035942 or later. Filters that contain other properties aren't available.
