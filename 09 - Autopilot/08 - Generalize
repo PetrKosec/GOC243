@@ -1,0 +1,11 @@
+5x Windows:
+	• Install provisioning package
+	• oscdimg -n -m C:\Temp\ppkgfolder C:\Temp\package.iso
+	• Resetting this PC
+	• Pre-provisioning with Windows Autopilot
+	• Reset device
+
+Permission request:
+	• Windows Configuration Designer (WCD)
+
+start ms-chx:localonly
