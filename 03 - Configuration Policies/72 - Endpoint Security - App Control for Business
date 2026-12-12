@@ -1,0 +1,12 @@
+Name: 72: ES - App Control for Business (Built-in controls, Audit Enabled)
+Scope tags: T3
+Assignments:
+
+Policy creation type
+- Not configured
+- XML upload (Default)
+- Built-in controls
+
+Audit mode: Enabled
+Trust apps from managed installer: Disabled
+Trust apps with good reputation: Disabled
