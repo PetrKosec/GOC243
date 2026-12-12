@@ -1,0 +1,42 @@
+{
+  "Rules": [
+    {
+      "SettingName": "TPMReady",
+      "Operator": "IsEquals",
+      "DataType": "Boolean",
+      "Operand": true,
+      "MoreInfoUrl": "https://learn.microsoft.com/en-us/intune/device-security/compliance/create-custom-json",
+      "RemediationStrings": [
+        {
+          "Language": "en_US",
+          "Title": "TPM is not ready (actual: {ActualValue})",
+          "Description": "Check TPM status in Windows Security or firmware settings."
+        },
+        {
+          "Language": "cs_CZ",
+          "Title": "TPM není připraveno (zjištěno: {ActualValue})",
+          "Description": "Zkontrolujte stav TPM v Zabezpečení Windows nebo ve firmware."
+        }
+      ]
+    },
+    {
+      "SettingName": "FirewallEnabled",
+      "Operator": "IsEquals",
+      "DataType": "Boolean",
+      "Operand": true,
+      "MoreInfoUrl": "https://learn.microsoft.com/en-us/intune/device-security/compliance/create-custom-json",
+      "RemediationStrings": [
+        {
+          "Language": "en_US",
+          "Title": "Windows Firewall is not enabled for all profiles (actual: {ActualValue})",
+          "Description": "Enable Windows Firewall for Domain, Private and Public profiles."
+        },
+        {
+          "Language": "cs_CZ",
+          "Title": "Firewall není zapnutý pro všechny profily (zjištěno: {ActualValue})",
+          "Description": "Zapněte Windows Firewall pro profily Domain, Private a Public."
+        }
+      ]
+    }
+  ]
+}
