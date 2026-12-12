@@ -1,0 +1,31 @@
+Name: ES - AP - LAPS (EntraID, 7 days, GOPASAdmin)
+
+Backup Directory:
+- Disabled (password will not be backed up)(Default)
+- Backup the password to Microsoft Entra ID only
+
+Password Age Days: 7 (7-365)
+Administrator Account Name: KOA
+Password Complexity: Passphrase (short words)
+Passphrase Length: 8
+Password Length: 64
+
+Post Authentication Actions
+- Reset password: upon expiry of the grace period, the managed account password will be reset.
+
+Post Authentication Reset Delay: 0 (0-24)
+
+Automatic Account Management Enabled
+- The target account will be automatically managed
+
+Automatic Account Management Target
+- Manage a new custom administrator account (Default)
+
+Automatic Account Management Name Or Prefix: 
+- GOPASAdmin
+
+Automatic Account Management Enable Account
+- The target account will be enabled
+
+Automatic Account Management Randomize Name
+- The name of the target account will use a random numeric suffix (6)
