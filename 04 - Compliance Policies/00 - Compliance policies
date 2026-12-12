@@ -1,0 +1,30 @@
+Custom Compliance
+- Discovery script
+- JSON file with your custom compliance settings
+- Run interval (minutes) - 15 minutes - 8 hours
+
+Device Health (DHA: Device Health Attestation) = HealthAttestation CSP (DHA-CSP)
+- BitLocker - Require
+- Secure Boot - Require
+- Code integrity - Require
+
+Device Properties
+- Minimum OS version
+- Maximum OS version
+- Minimum OS version for mobile devices
+- Maximum OS version for mobile devices
+- Valid operating system builds
+
+Configuration Manager Compliance
+- Require device compliance from Configuration Manager (only co-management devices)
+
+System Security
+- Password
+- Encryption
+- Defender
+
+Microsoft Defender for Endpoint
+- Require the device to be at or under the machine risk score
+
+Windows Subsystem for Linux (WSL)
+- Allowed Linux distributions and versions
