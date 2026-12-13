@@ -3,27 +3,27 @@ Connect-MgGraph -Scopes "Group.ReadWrite.All"
 
 $Groups = @(
     @{
-        DisplayName = "GOC243-INTUNE-Phase-LAB"
+        DisplayName = "INTUNE-Phase-LAB"
         Description = "Lab and test devices for Intune deployments"
         MailNickname = "INTUNEPhaseLAB"
     },
     @{
-        DisplayName = "GOC243-INTUNE-Phase-PRODUCTION"
+        DisplayName = "INTUNE-Phase-PRODUCTION"
         Description = "Production devices for Intune deployments"
         MailNickname = "INTUNEPhasePRODUCTION"
     },
     @{
-        DisplayName = "GOC243-INTUNE-Ring-1"
+        DisplayName = "INTUNE-Ring-1"
         Description = "Pilot ring (IT administrators)"
         MailNickname = "INTUNERing1"
     },
     @{
-        DisplayName = "GOC243-INTUNE-Ring-2"
+        DisplayName = "INTUNE-Ring-2"
         Description = "Early adopters and power users"
         MailNickname = "INTUNERing2"
     },
     @{
-        DisplayName = "GOC243-INTUNE-Ring-3"
+        DisplayName = "INTUNE-Ring-3"
         Description = "Broad production deployment"
         MailNickname = "INTUNERing3"
     }
