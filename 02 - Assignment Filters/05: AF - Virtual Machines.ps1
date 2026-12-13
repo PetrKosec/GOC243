@@ -3,7 +3,7 @@ Connect-MgGraph -Scopes "DeviceManagementConfiguration.ReadWrite.All"
 
 # Definice filtru
 $filter = @{
-    displayName = "04: Virtual Machines"
+    displayName = "05: Virtual Machines"
     description = "Cílení na zařízení, která jsou VM"
     platform = "windows10AndLater"
     rule = '(device.deviceModel -contains "Virtual")'
