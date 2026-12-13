@@ -1,13 +1,14 @@
-	• Above Lock
-		○ Allow Cortana Above Lock
-		○ Allow Toasts
+- Above Lock
+	- Allow Cortana Above Lock (AllowCortanaAboveLock)
+	- Allow Toasts (AllowToasts)
+	- Configure Audio On Lock Screen (ConfigureAudioOnLockScreen)
 
-	• Account Management
-		○ Deletion Policy
-		○ Enable Profile Manager
-		○ Profile Inactivity Treshold
-		○ Storage Capacity Start Deletion
-		○ Storage Capacity Stop Deletion
+- Account Management (AccountManagement CSP)
+	- Deletion Policy (UserProfileManagement/DeletionPolicy)
+	- Enable Profile Manager (UserProfileManagement/EnableProfileManager)
+	- Profile Inactivity Threshold (UserProfileManagement/ProfileInactivityThreshold)
+	- Storage Capacity Start Deletion (UserProfileManagement/StorageCapacityStartDeletion)
+	- Storage Capacity Stop Deletion (UserProfileManagement/StorageCapacityStopDeletion)
 
 	• Accounts
 		○ Allow Adding Non Microsoft Accounts Manually
