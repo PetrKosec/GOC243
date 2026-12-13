@@ -1,0 +1,8 @@
+Name: Above Lock
+
+Configure Audio On Lock Screen
+- No audio playback or recording on lock screen
+
+Allow Toasts: Block
+
+Allow Cortana Above Lock: Block
