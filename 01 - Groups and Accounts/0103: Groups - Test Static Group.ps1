@@ -1,5 +1,5 @@
 # Define the group name and description
-$groupname = "GOC243 - Static Group"
+$groupname = "Test Static Group"
 $groupdescription = "TestGroupDescription"
 
 # We will use the group name as the mail nickname but remove all spaces and special characters and convert to lowercase
