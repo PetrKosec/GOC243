@@ -1,6 +1,6 @@
 # Define the group name and description
-$groupname = "GOC243 - Windows Autopilot Devices"
-$groupdescription = "GOC243 - Autopilot Devices"
+$groupname = "All Windows Autopilot Devices"
+$groupdescription = "All Autopilot Devices"
 
 # Define the membership rule for devices with a physical ID containing "[ZTDID]"
 # Note: We have single quotes around the rule because we are using double quotes in the rule
