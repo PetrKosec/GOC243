@@ -1,6 +1,6 @@
 # 1. Vytvoření Assignment Filter
 $filter = @{
-    displayName = "Autopilot Corporate Devices"
+    displayName = "06: Autopilot Corporate Devices"
     description = "Filtr pro firemní zařízení s Autopilotem"
     platform = "windows10AndLater"
     rule = '(device.deviceOwnership -eq "Corporate") and (device.enrollmentProfileName -eq "Autopilot")'
