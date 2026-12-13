@@ -37,7 +37,7 @@ Import-Module Microsoft.Graph.Authentication
 Connect-MgGraph -Scopes "DeviceManagementConfiguration.ReadWrite.All" -NoWelcome
 
 $GraphBase  = "https://graph.microsoft.com/beta"
-$PolicyName = "Above Lock"
+$PolicyName = "001: Above Lock"
 
 # Verified Settings Catalog definitions
 $SettingIds = @(
