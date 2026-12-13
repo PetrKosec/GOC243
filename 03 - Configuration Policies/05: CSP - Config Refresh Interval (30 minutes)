@@ -1,0 +1,8 @@
+Name: 05: CSP - Config Refresh Interval (30 minutes)
+
+Config Refresh
+- Refresh cadence: 30 minutes (30 - 1440)
+- Config refresh: Enabled
+
+Assignment via Policy sets:
+- Wave-1 (LAB)
