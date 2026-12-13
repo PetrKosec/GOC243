@@ -1,0 +1,7 @@
+macOS
+brew install --cask powershell
+pwsh
+$PSVersionTable
+
+brew update
+brew upgrade powershell
