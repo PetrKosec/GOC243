@@ -25,7 +25,7 @@ $PasswordProfile = @{
 $Users = @(
     @{
         DisplayName = "User-1"
-        UserName = "User1"
+        UserName = "User-1"
         MailNickname = "User-1"
     },
     @{
