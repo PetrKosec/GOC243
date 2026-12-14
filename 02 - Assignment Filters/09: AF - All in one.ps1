@@ -16,22 +16,36 @@ Connect-MgGraph -Scopes "DeviceManagementConfiguration.ReadWrite.All" -NoWelcome
 $Filters = @(
 
     @{
+        displayName   = "03: Corporate Windows devices"
+        description   = "GOC243 - Corporate Windows devices only"
+        platform      = "windows10AndLater"
+        rule          = '(device.deviceOwnership -eq "Corporate")'
+    }
+
+    @{
+        displayName   = "04: Personal Windows devices"
+        description   = "GOC243 - Personal Windows devices only"
+        platform      = "windows10AndLater"
+        rule          = '(device.deviceOwnership -eq "Personal")'
+    }
+    
+    @{
         displayName = "05: Virtual Machines"
-        description = "VMs"
+        description = "GOC243 - VMs"
         platform    = "windows10AndLater"
         rule        = '(device.model -contains "Microsoft Virtual Machine") or (device.model -contains "VMware Virtual Platform")'
     }
 
     @{
         displayName = "07: Entra Joined Devices"
-        description = "Filter for Microsoft Entra Joined devices"
+        description = "GOC243 - Filter for Microsoft Entra Joined devices"
         platform    = "windows10AndLater"
         rule        = '(device.deviceTrustType -eq "Azure AD joined")'
     }
 
     @{
         displayName = "08: Entra Hybrid Joined Devices"
-        description = "Filter for Microsoft Entra Hybrid Joined devices"
+        description = "GOC243 - Filter for Microsoft Entra Hybrid Joined devices"
         platform    = "windows10AndLater"
         rule        = '(device.deviceTrustType -eq "Hybrid Azure AD joined")'
     }
