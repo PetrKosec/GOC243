@@ -4,7 +4,7 @@ Connect-MgGraph -Scopes "DeviceManagementConfiguration.ReadWrite.All"
 # Assignment Filter configuration
 $body = @{
     "@odata.type" = "#microsoft.graph.deviceAndAppManagementAssignmentFilter"
-    displayName   = "Entra Joined Devices"
+    displayName   = "07: Entra Joined Devices"
     description   = "Filter for Microsoft Entra Joined devices"
     platform      = "windows10AndLater"
     rule          = '(device.deviceTrustType -eq "Azure AD joined")'
