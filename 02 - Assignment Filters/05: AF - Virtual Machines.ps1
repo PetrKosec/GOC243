@@ -4,7 +4,7 @@ Connect-MgGraph -Scopes "DeviceManagementConfiguration.ReadWrite.All"
 # Definice filtru
 $filter = @{
     displayName = "05: Virtual Machines"
-    description = "Cílení na zařízení, která jsou VM"
+    description = "VMs"
     platform = "windows10AndLater"
     rule = '(device.deviceModel -contains "Virtual")'
 }
@@ -21,4 +21,4 @@ $createdFilter = Invoke-MgGraphRequest -Method POST `
 # Výstup ID filtru
 $createdFilter.id
 
-rule = '(device.deviceModel -eq "Microsoft Virtual Machine") or (device.deviceModel -eq "VMware Virtual Platform")'
+# rule = '(device.deviceModel -eq "Microsoft Virtual Machine") or (device.deviceModel -eq "VMware Virtual Platform")'
