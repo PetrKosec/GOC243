@@ -1,22 +1,27 @@
-# Přihlášení do Microsoft Graph
+# Connect to Microsoft Graph
 Connect-MgGraph -Scopes "DeviceManagementConfiguration.ReadWrite.All"
 
-# Vytvoření Assignment Filteru
+# Assignment Filter configuration
 $body = @{
- "@odata.type" = "#microsoft.graph.deviceAndAppManagementAssignmentFilter"
- displayName = "Entra Joined Devices"
- description = "Filter pro Entra Joined zařízení"
- platform = "windows10AndLater"
- rule = '(device.trustType -eq "Azure AD Joined")'
+    "@odata.type" = "#microsoft.graph.deviceAndAppManagementAssignmentFilter"
+    displayName   = "Entra Joined Devices"
+    description   = "Filter for Microsoft Entra Joined devices"
+    platform      = "windows10AndLater"
+    rule          = '(device.deviceTrustType -eq "Azure AD joined")'
 } | ConvertTo-Json -Depth 10
 
-Invoke-MgGraphRequest `
- -Method POST `
- -Uri "https://graph.microsoft.com/beta/deviceManagement/assignmentFilters" `
- -Body $body `
- -ContentType "application/json"
+# Display JSON before sending
+Write-Host "JSON request:" -ForegroundColor Cyan
+Write-Host $body
 
-# Výpis filtrů
-Invoke-MgGraphRequest `
- -Method GET `
- -Uri "https://graph.microsoft.com/beta/deviceManagement/assignmentFilters"
+# Create Assignment Filter
+try {
+    $result = Invoke-MgGraphRequest -Method POST -Uri "https://graph.microsoft.com/beta/deviceManagement/assignmentFilters" -Body $body -ContentType "application/json" -ErrorAction Stop
+
+    Write-Host "Assignment Filter created successfully!" -ForegroundColor Green
+    Write-Host "Filter ID: $($result.id)"
+}
+catch {
+    Write-Host "ERROR creating Assignment Filter:" -ForegroundColor Red
+    Write-Host $_.Exception.Message
+}
