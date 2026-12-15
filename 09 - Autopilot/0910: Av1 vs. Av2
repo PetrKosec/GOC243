@@ -1,3 +1,5 @@
+https://learn.microsoft.com/en-us/autopilot/device-preparation/compare
+
 • Autopilot V1: The original version, known for its basic automation features, including self-deployment mode and hybrid support. It required hardware hashes for device registration and had limitations in flexibility and compatibility.
 
 • Autopilot V2: Also referred to as Autopilot Device Preparation, this version modernizes the architecture, removing the hardware hash requirement and optimizing the out-of-box experience (OOBE). It focuses on cloud-first provisioning and offers real-time monitoring and advanced app delivery options
