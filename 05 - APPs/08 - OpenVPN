@@ -1,0 +1,14 @@
+# App name
+OpenVPN
+
+#Package name
+OpenVPN-2.7.8-I002-amd64.msi
+
+# Version
+2.7.802
+
+# Install command
+"%SystemRoot%\System32\msiexec.exe" /i "OpenVPN-2.7.8-I002-amd64.msi" /qn
+
+# Uninstall command
+"%SystemRoot%\System32\msiexec.exe" /X {3B61DFBB-A40B-4468-8E9D-A44BED7EE492} /qn
