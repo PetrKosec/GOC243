@@ -1,0 +1,14 @@
+Windows Notification Service
+Apple Notification Service
+
+Klíčové domény:
+	• *.notify.windows.com
+	• *.wns.windows.com
+	• *.mp.microsoft.com (telemetrie + metadata)
+	• *.msftncsi.com (kontrola konektivity, nepřímo ovlivňuje WNS)
+	• login.live.com (autentizace aplikací)
+Specifické WNS endpointy:
+	• https://wns.notify.windows.com/
+	• https://db5.notify.windows.com/
+	• https://bn1.notify.windows.com/
+https://*.notify.windows.com/?token=... (URI kanály)
