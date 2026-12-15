@@ -1,0 +1,47 @@
+Groups:
+- GOC243-Intune-L1-Admins
+- GOC243-Intune-L2-Admins
+
+Scope Tags:
+- GOC243-L1-Support
+- GOC243-L2-Support
+
+Role:
+- GOC243 - L1 Helpdesk
+- GOC243 - L2 Helpdesk
+
+Recommended enterprise design
+For most organizations I recommend:
+
+L1 Support
+	• Remote Sync
+	• Restart
+	• Device Read
+	• Compliance Read
+
+L2 Support
+	• All L1 permissions
+	• Device Rename
+	• Autopilot Read
+	• Configuration Profiles Read
+	• BitLocker Key Read
+
+Intune Admins
+	• Built-in Intune Administrator role
+	• All scope tags
+
+L1-Support
+│
+├── Compliance Policies
+├── Windows Apps
+├── Scripts
+└── Basic Device Actions
+
+L2-Support
+│
+├── Compliance Policies
+├── Configuration Profiles
+├── Applications
+├── PowerShell Scripts
+├── Remediations
+└── Advanced Device Operations
