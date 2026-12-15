@@ -1,3 +1,6 @@
+Windows Notification Service (WNS) je ve skutečnosti název pro cloudovou push notifikační službu Microsoftu,
+která spolupracuje s konkrétní Windows službou na klientovi (Windows Push Notifications User Service a související služby). 
+
 Windows Notification Service
 Apple Notification Service
 
