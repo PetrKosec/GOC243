@@ -1,7 +1,14 @@
 Name: 02: Search - Taskbar Mode (Hide icon)
+Description: SearchTaskBarMode
 
 Configuration Settings:
 Configure Search On Taskbar Mode: Hide
 
 Assignment via Policy Sets:
 Wave-1 (LAB)
+
+
+# Cesta k registru pro nastavení vyhledávání u přihlášeného uživatele
+$regPath = "HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Search"
+$name = "SearchBoxTaskbarMode"
+$value = 0 # 0 = Skrýt (Hide)
