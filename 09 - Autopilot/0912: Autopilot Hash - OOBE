@@ -1,0 +1,27 @@
+To obtain the hardware hash from the Out-of-Box Experience (OOBE) in Windows, you can follow these steps:
+
+	1. Boot the device and proceed to the OOBE screen.
+	2. Open Command Prompt by pressing Shift + F10.
+	3. Run a PowerShell script to gather the hardware hash. You can use the Get-WindowsAutoPilotInfo.ps1 script for this purpose.
+	
+Here's a simplified version of the process:
+	
+	1. Prepare a USB drive with the necessary files:
+		○ Download the Get-WindowsAutoPilotInfo.ps1 script from the PowerShell gallery.
+		○ Create a .CMD file with the following content:
+		@ECHO OFF
+echo Enabling WinRM
+PowerShell -NoProfile -ExecutionPolicy Unrestricted -Command Enable-PSRemoting -SkipNetworkProfileCheck -Force
+echo Gathering AutoPilot Hash
+PowerShell -NoProfile -ExecutionPolicy Unrestricted -Command %~dp0Get-WindowsAutoPilotInfo.ps1 -ComputerName $env:computername -OutputFile %~dp0compHash.csv -append
+echo Done!
+pause
+	2. Attach the USB drive to the device and boot it up.
+	3. Open Command Prompt by pressing Shift + F10 when you see the region information screen.
+	4. Run the .CMD file from the USB drive to gather the hardware hash
+	
+This method allows you to collect the hardware hash without completing the entire OOBE process
+
+Oa3tool /DecodeHwHash
+
+Gwmi win32_bios
