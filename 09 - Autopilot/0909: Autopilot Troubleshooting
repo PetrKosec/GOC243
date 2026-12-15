@@ -7,3 +7,25 @@ Application and Services Logs -> Microsoft -> Windows -> ModernDeployment-Diagno
 HKLM\SOFTWARE\Microsoft\Provisioning\Diagnostics\Autopilot
 
 Applications and Services Logs > Microsoft > Intune > ODJConnectorService
+
+
+Troubleshooting
+- Get-AutopilotDiagnostics.ps1
+- Control-Shift-D view built-in Windows Autopilot diagnostics
+- Mdmdiagnosticstool.exe -area Autopilot;TPM -cab c:\autopilot.cab
+- Get-AutopilotDiagnostics -CABFile C:\autopilot.cab
+- Get-AutopilotDiagnostics -online
+
+Tracking
+- AutopilotTracking.exe (cmd)
+
+Device Registration
+	- Get-WindowsAutopilotInfoCommunity.ps1 - Graph API
+	- Sysprep /oobe /reboot
+	- Windows key five times
+Group Tag
+
+Set-ExecutionPolicy bypass
+Install-Script get-windowsautopilotinfocommunity -Force
+
+get-windowsautopilotinfocommunity -Online -AddToGroup "User Driven AAD Admin" -Assign
