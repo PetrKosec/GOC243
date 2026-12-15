@@ -1,0 +1,9 @@
+Windows Autopilot troubleshooting FAQ | Microsoft Learn
+https://learn.microsoft.com/en-us/autopilot/troubleshooting-faq
+
+Windows Autopilot log
+Application and Services Logs -> Microsoft -> Windows -> ModernDeployment-Diagnostics-Provider -> Autopilot
+
+HKLM\SOFTWARE\Microsoft\Provisioning\Diagnostics\Autopilot
+
+Applications and Services Logs > Microsoft > Intune > ODJConnectorService
