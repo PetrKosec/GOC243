@@ -1,0 +1,27 @@
+• Autopilot V1: The original version, known for its basic automation features, including self-deployment mode and hybrid support. It required hardware hashes for device registration and had limitations in flexibility and compatibility.
+
+• Autopilot V2: Also referred to as Autopilot Device Preparation, this version modernizes the architecture, removing the hardware hash requirement and optimizing the out-of-box experience (OOBE). It focuses on cloud-first provisioning and offers real-time monitoring and advanced app delivery options
+
+Key Differences
+1. Architecture:
+• V1: Relied on hardware hashes for device registration, which could complicate the process.
+• V2: Eliminates the hardware hash requirement, simplifying device preparation and registration. 
+
+2. Deployment Experience:
+• V1: Provided a more traditional deployment experience with some limitations in app delivery during the provisioning process.
+• V2: Enhances the deployment experience by allowing apps not selected in the device preparation policy to install only after the provisioning process is complete, improving overall performance. 
+
+3. User Experience:
+• V1: Most OOBE pages were hidden, leading to a streamlined but less informative setup process.
+• V2: Some OOBE pages reappear, providing users with more information during setup, such as security settings and device type questions. 
+
+4. App Management:
+• V1: Allowed for more extensive app management during the provisioning process.
+• V2: Limits the number of apps that can be selected in the device preparation policy to 10, focusing on a more targeted approach. 
+
+5. Hybrid Support:
+• V1: Supported hybrid Entra ID join, allowing for integration with existing infrastructures.
+• V2: Currently does not support hybrid join or pre-provisioning, which may limit its use in certain environments. 
+
+Conclusion
+Choosing between Autopilot V1 and V2 depends on your organization's specific needs. Autopilot V2 is ideal for modern Windows 11 environments that prioritize cloud-first provisioning and simplified deployment processes, while Autopilot V1 may still be suitable for organizations requiring hybrid support and more extensive app management capabilities. Understanding these differences can help IT administrators make informed decisions about their deployment strategies.
