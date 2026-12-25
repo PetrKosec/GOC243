@@ -11,13 +11,20 @@ https://store.rg-adguard.net
 https://msft-store.tplant.com.au/
 
 https://github.com/maxbakhub/winposh/blob/main/WindowsDesktopManagement/Download-AppxPackage.ps1
+
 Download-AppxPackage "https://apps.microsoft.com/detail/9NKSQGP7F2NH" "$ENV:USERPROFILE\Desktop
 Add-AppxPackage -Path .\MicrosoftWhiteboard.msixbundle
 ```
 Varianta 2: Winget
 ```
+WinGet --version
+WinGet upgrade winget
+Winget search --name Calculator
+
 winget search Whiteboard
 winget show 9NKSQGP7F2NH
+
+Winget download --name "Windows Calculator" -s msstore --authentication-mode interactive
 
 winget install Microsoft.Whiteboard
 winget download Microsoft.Whiteboard
