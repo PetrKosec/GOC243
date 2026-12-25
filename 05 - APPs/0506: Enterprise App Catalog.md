@@ -1,8 +1,20 @@
 Microsoft PowerShell Core
 
 	- Automatically update
+		- Program (system)
+		- Scope tags
+		- Supersedence
+			- Windows catalog app (Win32)
+			- Windows Auto Update Catalog app
+		- Assignment
 	
-	- Update with supersedence
+	- Update with supersedence (10+1) = Windows catalog app (Win32)
+		- Program
+		- Requirements
+		- Detection rules
+		- Scope tags
+		- Supersedence
+	
 		○ "%SystemRoot%\System32\msiexec.exe" /i "PowerShell-7.6.6-win-x64.msi" /qn
 		○ "%SystemRoot%\System32\msiexec.exe" /X {B1A9B37E-00B6-4BFD-A439-3120FE4F766E} /qn
 		
