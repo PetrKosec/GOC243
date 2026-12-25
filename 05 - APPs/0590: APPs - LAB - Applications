@@ -1,0 +1,57 @@
+DeployR (2Pint Software)
+
+Get-FileHash
+
+certutil -?
+certutil -hashfile -?
+
+Chrome
+%ProgramFiles%\Google\Chrome\Application
+
+
+NPP
+"npp.8.8.7.Installer.x64.exe" /S /noUpdater
+"%ProgramFiles%\Notepad++\uninstall.exe" /S
+
+
+GIMP
+Gimp.exe /VERYSILENT /NORESTART /SUPRESSMSGBOXES /ALLUSERS /MERGETASKS="!desktopicon"
+%ProgramFiles%\GIMP 3\uninst\unins000.exe /VERYSILENT
+ 
+%ProgramFiles%\GIMP 3\bin
+HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\GIMP-3_is1
+Version…
+ 
+Remote Help
+"remotehelpinstaller_bd142b4c833c024a512ed124a1f9058461e18cab.exe" /quiet acceptTerms=1 enableAutoUpdates=0
+"remotehelpinstaller_bd142b4c833c024a512ed124a1f9058461e18cab.exe" /uninstall /quiet acceptTerms=1
+ 
+%ProgramFiles%\Remote help
+RemoteHelp.exe
+10.3.10186.1000
+No, Yes
+
+7ZIP
+
+"%SystemRoot%\System32\msiexec.exe" /i "7z2501-x64.msi" /qn REBOOT=ReallySuppress
+"%SystemRoot%\System32\msiexec.exe" /X {23170F69-40C1-2702-2501-000001000000} /qn
+
+%ProgramFiles%\7-Zip
+7zFM.exe
+25.1.0.0
+
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\{23170F69-40C1-2702-2501-000001000000}
+25.01.00.0
+
+NPP
+"npp.8.8.7.Installer.x64.exe" /S /noUpdater
+"%ProgramFiles%\Notepad++\uninstall.exe" /S
+
+AIMP
+Aimp.exe /AUTO /SILENT
+%ProgramFiles%\AIMP\Uninstall.exe /AUTO /SILENT
+ 
+Detection Rules:
+%ProgramFiles%\AIMP
+HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\AIMP
+DisplayVersion equals 5.40.2653…
