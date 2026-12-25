@@ -20,13 +20,13 @@ Module 1: Introduction to Microsoft Intune
 - Common Workloads #2: Configuring Profiles and Conditional Access
  
 Module 2: Deploying Applications and PowerShell Scripts in Intune
-* Understanding the Intune Application Options
-* Creating and Deploying Win32 Applications
-* Using the Microsoft Win32 Content Prep Tool
-* Configuring Delivery Optimization Settings for Application Deployments
-* Troubleshooting Application Installs
-* Creating and Deploying PowerShell Scripts
-* Troubleshooting PowerShell Scripts
+- Understanding the Intune Application Options
+- Creating and Deploying Win32 Applications
+- Using the Microsoft Win32 Content Prep Tool
+- Configuring Delivery Optimization Settings for Application Deployments
+- Troubleshooting Application Installs
+- Creating and Deploying PowerShell Scripts
+- Troubleshooting PowerShell Scripts
  
 Module 3: Configuring Windows Devices and Delegating Access
 * Introduction to Endpoint Security Features in Intune
