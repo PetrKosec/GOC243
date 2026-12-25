@@ -28,6 +28,7 @@ WinGet install wingetcreate
 wingetcreate -?
 
 Winget download --name "Windows Calculator" -s msstore --authentication-mode interactive
+Winget download Calculator -s msstore --authentication-mode interactive
 
 winget install Microsoft.Whiteboard
 winget download Microsoft.Whiteboard
