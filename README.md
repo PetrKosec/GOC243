@@ -9,15 +9,15 @@
 - Troubleshooting
 
 Module 1: Introduction to Microsoft Intune
-* Primer for Windows 10 and Windows 11 Management Using Microsoft Intune
-* Integration with ConfigMgr (Co-management and Tenant Attach)
-* Setting Up Azure Active Directory, DNS, and Custom Domains
-* Creating Users and Groups and Assigning Licenses
-* Enrolling Windows Devices to Intune and Creating Device Groups
-* Azure AD Join vs. Azure AD Registration vs. Hybrid Azure AD Join
-* Understanding Azure and Intune Security
-* Common Workloads #1: Deploying Updates, Applications, and Scripts 
-* Common Workloads #2: Configuring Profiles and Conditional Access
+- Primer for Windows 10 and Windows 11 Management Using Microsoft Intune
+- Integration with ConfigMgr (Co-management and Tenant Attach)
+- Setting Up Azure Active Directory, DNS, and Custom Domains
+- Creating Users and Groups and Assigning Licenses
+- Enrolling Windows Devices to Intune and Creating Device Groups
+- Azure AD Join vs. Azure AD Registration vs. Hybrid Azure AD Join
+- Understanding Azure and Intune Security
+- Common Workloads #1: Deploying Updates, Applications, and Scripts
+- Common Workloads #2: Configuring Profiles and Conditional Access
  
 Module 2: Deploying Applications and PowerShell Scripts in Intune
 * Understanding the Intune Application Options
