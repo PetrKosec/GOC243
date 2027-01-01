@@ -1,0 +1,4 @@
+defaults read /Applications/Firefox.app/Contents/Info CFBundleIdentifier
+defaults read /Applications/Firefox.app/Contents/Info CFBundleShortVersionString
+
+/usr/libexec/PlistBuddy -c "Print CFBundleIdentifier" -c "Print CFBundleShortVersionString" /Applications/Firefox.app/Contents/Info.plis
