@@ -13,3 +13,11 @@ Invoke-MgGraphRequest -Method PATCH -Uri $uri `
 
 # Kontrola
 Invoke-MgGraphRequest -Method GET -Uri $uri
+
+Connect-MgGraph -Scopes "WindowsUpdates.ReadWrite.All"
+
+$uri = "https://graph.microsoft.com/beta/admin/windows/updates/tenantSettings"
+
+$result = Invoke-MgGraphRequest -Method GET -Uri $uri
+
+$result.areDataProcessorServiceForWindowsFeaturesEnabled
