@@ -2,6 +2,7 @@
 - Company Portal (UWP - per All Users)
 - PowerShell
 - Visual Studio Code
+- Microsoft PC Manager
 
 Varianta 1: Download MSIX Apps
 ```
