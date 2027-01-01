@@ -21,6 +21,8 @@ WinGet --version
 WinGet upgrade winget
 Winget search --name Calculator
 
+winget download "Company Portal" --source msstore
+
 winget search Whiteboard
 winget show 9NKSQGP7F2NH
 
