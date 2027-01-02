@@ -1,0 +1,36 @@
+1. Safari na tvém MacBooku Pro
+
+- Zapnout Prevent Cross-Site Tracking.
+- Zapnout Hide IP Address from Trackers.
+- Zapnout Fraudulent Website Warning.
+- Používat Private Relay, pokud máš iCloud+.
+- Omezit rozšíření na nezbytné minimum.
+
+Safari nabízí také Lockdown Mode, ale ten je určen hlavně proti vysoce sofistikovaným cíleným útokům a omezuje funkčnost některých webů.
+
+2. Edge na Windows
+
+- Zapnout Microsoft Defender SmartScreen.
+- Zapnout Enhanced Security Mode na úroveň Balanced.
+- Zapnout prevenci sledování na Strict, pokud nebude narušovat potřebné weby.
+- Vypnout nepotřebné personalizační a diagnostické funkce.
+
+Režim Enhanced Security omezuje útočnou plochu například vypnutím JIT kompilace JavaScriptu na chráněných webech.
+
+3. Firefox pro soukromí
+- Enhanced Tracking Protection: Strict.
+- Zapnout HTTPS-Only Mode.
+- Používat DNS over HTTPS s důvěryhodným poskytovatelem.
+- Nainstalovat pouze nezbytná rozšíření, například uBlock Origin.
+
+Firefox má navíc Total Cookie Protection, který odděluje cookies jednotlivých webů.
+
+Co má ještě větší význam
+
+Proti skutečnému napadení bych prioritně používal:
+
+- Automatické bezpečnostní aktualizace prohlížeče i systému.
+- Passkeys nebo YubiKey pro důležité účty, ideálně s FIDO2/WebAuthn.
+- Oddělený profil pro bankovnictví a citlivé účty.
+- Minimum rozšíření, protože i rozšíření mohou představovat bezpečnostní riziko.
+- Oddělené účty bez administrátorských oprávnění pro běžnou práci.
