@@ -2,7 +2,7 @@ Connect-MgGraph -Scopes "DeviceManagementConfiguration.ReadWrite.All"
 
 $body = @{
     "@odata.type" = "#microsoft.graph.deviceAndAppManagementAssignmentFilter"
-    displayName   = "03: Corporate Windows devices"
+    displayName   = "05: Corporate Windows devices"
     description   = "Corporate Windows devices only"
     platform      = "windows10AndLater"
     rule          = '(device.deviceOwnership -eq "Corporate")'
